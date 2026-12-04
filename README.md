@@ -19,11 +19,11 @@ Day-wise Java Full Stack code and practice from my 3-months HCL training, coveri
 - [x] Phase 1: Modern Java
 - [x] Phase 1: Git, Maven and Debugging
 - [x] Phase 1: SQL and Database
-- [ ] Phase 2: Spring Boot and REST APIs
-- [ ] Phase 2: Spring Security and JWT
+- [x] Phase 2: Spring Boot and REST APIs
+- [x] Phase 2: Spring Security and JWT
 - [ ] Phase 2: Testing and Code Quality
 - [ ] Phase 2: Design Patterns and SOLID
-- [ ] Phase 3: HTML, CSS and Bootstrap
+- [x] Phase 3: HTML, CSS and Bootstrap
 - [ ] Phase 3: JavaScript and TypeScript
 - [ ] Phase 3: React.js
 - [ ] Phase 3: Full-Stack Integration
