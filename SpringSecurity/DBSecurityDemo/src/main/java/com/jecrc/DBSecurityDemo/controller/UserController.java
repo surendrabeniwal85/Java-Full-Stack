@@ -4,6 +4,7 @@ import com.jecrc.DBSecurityDemo.dto.UserRegisterRequestDto;
 import com.jecrc.DBSecurityDemo.dto.UserRegisterResponseDto;
 import com.jecrc.DBSecurityDemo.service.AuthService;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.csrf.CsrfToken;
@@ -33,9 +34,9 @@ public class UserController {
 //        return "Hello";
 //    }
     @GetMapping("/hello")
-    public String sayHello()
+    public String sayHello(Authentication authentication)
     {
-        return "Hello";
+        return "Hello, You are Logged in as: " + authentication.getName();
     }
     //RegisterDto
     @PostMapping("/register")
