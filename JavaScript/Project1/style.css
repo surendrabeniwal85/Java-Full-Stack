@@ -1,0 +1,20 @@
+table {
+    background-color: antiquewhite;
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+    border: 2px solid black;
+}
+
+td,th{
+    border: 1px solid black;
+    padding: 12px;
+}
+.navbar
+{
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px auto;
+}
