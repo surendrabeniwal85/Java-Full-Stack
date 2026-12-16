@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JECRC University | Student Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-mark">J</div>
+        <div>
+            <h1>JECRC University</h1>
+            <p>Student Profile & Marks Management</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-intro">
+            <div>
+                <p class="eyebrow">STUDENT SERVICES</p>
+                <h2>Student Records</h2>
+                <p class="intro-text">Add student details, enter marks and view academic results in one place.</p>
+            </div>
+        </section>
+
+        <section class="summary-grid" aria-label="Student summary">
+            <article class="summary-card">
+                <p>Total students</p>
+                <h3 id="totalStudents">0</h3>
+            </article>
+            <article class="summary-card">
+                <p>Average percentage</p>
+                <h3 id="averagePercentage">—</h3>
+            </article>
+            <article class="summary-card">
+                <p>Students passed</p>
+                <h3 id="passedStudents">0</h3>
+            </article>
+        </section>
+
+        <section class="panel" id="student-form-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Add Student</h2>
+                    <p>Fill in the student information and marks below.</p>
+                </div>
+            </div>
+
+            <form id="studentForm">
+                <h3 class="form-subheading">Student information</h3>
+                <div class="form-grid">
+                    <label for="firstName">First name
+                        <input id="firstName" type="text" maxlength="40" required placeholder="Enter first name">
+                    </label>
+                    <label for="lastName">Last name
+                        <input id="lastName" type="text" maxlength="40" required placeholder="Enter last name">
+                    </label>
+                    <label for="rollNumber">Roll number
+                        <input id="rollNumber" type="text" maxlength="24" required placeholder="e.g. 23BCON1234">
+                    </label>
+                    <label for="age">Age
+                        <input id="age" type="number" min="15" max="100" required placeholder="Enter age">
+                    </label>
+                    <label for="department">Department
+                        <select id="department" required>
+                            <option value="">Select department</option>
+                            <option>Computer Science & Engineering</option>
+                            <option>Information Technology</option>
+                            <option>Artificial Intelligence & Data Science</option>
+                            <option>Electronics & Communication</option>
+                            <option>Mechanical Engineering</option>
+                            <option>Electrical Engineering</option>
+                            <option>Business Administration</option>
+                            <option>Commerce</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+                    <label for="semester">Semester
+                        <select id="semester" required>
+                            <option value="">Select semester</option>
+                            <option value="1">Semester 1</option>
+                            <option value="2">Semester 2</option>
+                            <option value="3">Semester 3</option>
+                            <option value="4">Semester 4</option>
+                            <option value="5">Semester 5</option>
+                            <option value="6">Semester 6</option>
+                            <option value="7">Semester 7</option>
+                            <option value="8">Semester 8</option>
+                        </select>
+                    </label>
+                </div>
+
+                <h3 class="form-subheading marks-heading">Subject marks <span>Each subject is out of 100</span></h3>
+                <div class="form-grid marks-grid">
+                    <label for="mark1">JavaScript
+                        <input class="mark-input" id="mark1" type="number" min="0" max="100" required placeholder="0–100">
+                    </label>
+                    <label for="mark2">Database Systems
+                        <input class="mark-input" id="mark2" type="number" min="0" max="100" required placeholder="0–100">
+                    </label>
+                    <label for="mark3">Web Technology
+                        <input class="mark-input" id="mark3" type="number" min="0" max="100" required placeholder="0–100">
+                    </label>
+                    <label for="mark4">Data Structures
+                        <input class="mark-input" id="mark4" type="number" min="0" max="100" required placeholder="0–100">
+                    </label>
+                    <label for="mark5">Computer Networks
+                        <input class="mark-input" id="mark5" type="number" min="0" max="100" required placeholder="0–100">
+                    </label>
+                </div>
+
+                <div class="result-preview" id="resultPreview">Enter all five marks to see a result preview.</div>
+                <div class="form-actions">
+                    <button class="button button-light" type="reset">Clear form</button>
+                    <button class="button button-primary" type="submit">Save student</button>
+                </div>
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="panel records-panel" id="records">
+            <div class="section-heading records-heading">
+                <div>
+                    <h2>Student Records</h2>
+                    <p id="tableSummary">0 students saved</p>
+                </div>
+                <input id="searchInput" class="search-input" type="search" placeholder="Search name or roll number" aria-label="Search students">
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Roll number</th>
+                            <th>Department / Semester</th>
+                            <th>Total / 500</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Result</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody">
+                        <tr><td colspan="8" class="empty-message">No student records yet. Add a student using the form above.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>JECRC University · Student Records Project</footer>
+    <script src="app.js"></script>
+</body>
+</html>

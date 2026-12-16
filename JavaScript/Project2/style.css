@@ -1,0 +1,421 @@
+:root {
+    --red: #a51d35;
+    --red-dark: #85172a;
+    --navy: #202a44;
+    --text: #252b36;
+    --muted: #6b7280;
+    --border: #e2e5eb;
+    --background: #f5f6f8;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px max(5%, calc((100% - 1180px) / 2));
+    background: var(--white);
+    border-bottom: 3px solid var(--red);
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    background: var(--red);
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.site-header p {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: 30px auto 48px;
+}
+
+.page-intro {
+    margin-bottom: 22px;
+}
+
+.eyebrow {
+    margin: 0 0 5px;
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.page-intro h2 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 30px;
+}
+
+.intro-text {
+    margin: 6px 0 0;
+    color: var(--muted);
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.summary-card,
+.panel {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.summary-card {
+    padding: 18px 20px;
+    border-top: 3px solid var(--red);
+}
+
+.summary-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.summary-card h3 {
+    margin: 7px 0 0;
+    color: var(--navy);
+    font-size: 28px;
+}
+
+.panel {
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 21px;
+}
+
+.section-heading p {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.form-subheading {
+    margin: 22px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    color: var(--navy);
+    font-size: 15px;
+}
+
+.form-subheading:first-child {
+    margin-top: 0;
+}
+
+.marks-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.marks-heading span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #363d4a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 11px;
+    border: 1px solid #cfd4dd;
+    border-radius: 5px;
+    background: white;
+    color: var(--text);
+    font: inherit;
+    font-weight: 400;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #e8b9c2;
+    border-color: var(--red);
+}
+
+.marks-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.result-preview {
+    margin-top: 18px;
+    padding: 12px 14px;
+    background: #f8f0f1;
+    border-left: 3px solid var(--red);
+    border-radius: 4px;
+    color: #4a2830;
+    font-size: 14px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.button {
+    padding: 10px 17px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button-primary {
+    background: var(--red);
+    color: white;
+}
+
+.button-primary:hover {
+    background: var(--red-dark);
+}
+
+.button-light {
+    border-color: #cfd4dd;
+    background: white;
+    color: var(--text);
+}
+
+.form-message {
+    min-height: 20px;
+    margin: 10px 0 0;
+    color: #187347;
+    font-size: 13px;
+}
+
+.form-message.error {
+    color: #b42332;
+}
+
+.records-heading {
+    align-items: center;
+}
+
+.search-input {
+    max-width: 290px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+th {
+    background: #f7f8fa;
+    color: #515968;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+tbody tr:hover {
+    background: #fcfcfd;
+}
+
+.student-name {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.department-cell {
+    min-width: 190px;
+}
+
+.grade-badge,
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.grade-badge {
+    background: #edf0f7;
+    color: var(--navy);
+}
+
+.status-passed {
+    background: #e7f5ec;
+    color: #176b3a;
+}
+
+.status-failed {
+    background: #fbe9e9;
+    color: #a51d35;
+}
+
+.delete-button {
+    padding: 6px 9px;
+    border: 1px solid #e5bfc5;
+    border-radius: 4px;
+    background: white;
+    color: var(--red);
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #fff1f2;
+}
+
+.empty-message {
+    padding: 28px 12px;
+    color: var(--muted);
+    text-align: center;
+}
+
+footer {
+    padding: 20px;
+    border-top: 1px solid var(--border);
+    background: white;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 850px) {
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .marks-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .site-header {
+        padding: 14px 5%;
+    }
+
+    .site-header h1 {
+        font-size: 17px;
+    }
+
+    .container {
+        width: 92%;
+        margin-top: 22px;
+    }
+
+    .page-intro h2 {
+        font-size: 25px;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .summary-card {
+        padding: 14px 16px;
+    }
+
+    .summary-card h3 {
+        font-size: 24px;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .form-grid,
+    .marks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .marks-heading,
+    .records-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-input {
+        max-width: none;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .button {
+        width: 100%;
+    }
+}
