@@ -1,0 +1,19 @@
+{
+  "name": "day03",
+  "version": "1.0.0",
+  "description": "\"My First React Program\"",
+  "license": "ISC",
+  "author": "\"Surendra Beniwal\"",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
