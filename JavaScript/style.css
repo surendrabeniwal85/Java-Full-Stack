@@ -1,0 +1,11 @@
+div{
+    background-color: antiquewhite;
+    width: 50%;
+    text-align: center;
+    border: 2px solid black;
+    float: left;
+    display: flex;
+    box-sizing: border-box;
+    padding: 50px;
+    justify-content: center;
+}
