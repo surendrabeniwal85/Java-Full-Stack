@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Student Management System</h1>
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+            <div class="card">
+                <h3>Average Marks</h3>
+                <h2 id="averageMarks">0</h2>
+            </div>
+            <div class="card">
+                <h3>Passed Student</h3>
+                <h2 id="passeDStudents">0</h2>
+            </div>
+        </div>
+
+    <h2>Student Registration</h2>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
+        <label>Student Name</label>
+        <input type="text"
+               id="name"
+               placeholder="Enter Student Name" required>
+        <label>Email ID</label>
+        <input type="email"
+               id="email"
+               placeholder="Enter Email" required>
+        <label>Marks</label>
+        <input type="number"
+               id="marks"
+               placeholder="Enter Marks"
+               min="0"
+               max="100" required>
+        <button type="submit" id="submitBtn">Add Student</button>
+        <button type="button" id="cancelBtn" hidden>Cancel</button>
+    </form>
+    <h2>Student Record</h2>
+    <input type="text"
+           id="search"
+           placeholder="Search Student By Name">
+    <button type="button" id="filterBtn">
+        Show Passed Students
+    </button>
+    <button type="button" id="showAllBtn">
+        Show All Students
+    </button>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Marks</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="studentTable">
+    </tbody>
+</table>
+</div>
+<p id="message" aria-live="polite"></p>
+<script src="./script.js"></script>
+</body>
+</html>
